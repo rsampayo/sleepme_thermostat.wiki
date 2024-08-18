@@ -21,31 +21,6 @@ You’ve got two options to install this integration:
 	•	Add the repository to HACS as a custom repository.
 	•	Install the integration directly through HACS for a smoother experience.
 
-Uploading Files to Home Assistant
-
-If you’ve chosen manual installation, here’s how you can upload the files to your Home Assistant instance:
-
-1. Installing the File Editor Add-on
-
-	•	Open Home Assistant: Log in to your Home Assistant instance.
-	•	Navigate to the Add-on Store: Go to Settings > Add-ons > Add-on Store.
-	•	Search for “File Editor”: In the Add-on Store, search for “File Editor.”
-	•	Install the Add-on: Click on the File Editor add-on, then click the Install button. Once installed, click Start to launch it.
-	•	Access the File Editor: Click Open Web UI to access the File Editor interface.
-
-2. Uploading Files
-
-The File Editor allows you to manage files but doesn’t support direct file uploads. You can upload files using one of these methods:
-
-	•	Option 1: Samba Share Add-on
-	•	Install the Samba Share add-on from the Add-on Store.
-	•	Use it to access your Home Assistant files from your computer’s file explorer.
-	•	Drag and drop your files into the appropriate directory (e.g., /config/custom_components/sleepme_thermostat/).
-	•	Option 2: SSH & Web Terminal Add-on
-	•	Install the SSH & Web Terminal add-on.
-	•	Use SCP (Secure Copy Protocol) to transfer files from your computer to Home Assistant.
-
-Once your files are uploaded, you can use the File Editor to tweak and manage them directly within Home Assistant. Don’t forget to restart Home Assistant after making changes!
 
 Configuration
 
@@ -53,7 +28,7 @@ Setting up the SleepMe Thermostat Integration is easy and guided, so you won’t
 
 Step 1: Enter Your API Token
 
-	•	What You’ll See: You’ll be prompted with a title that says, “Add SleepMe Docker PRO.”
+	•	What You’ll See: You’ll be prompted with a title that says, “Add SleepMe Dock PRO.”
 	•	What to Do: Just enter the API token provided by SleepMe into the field labeled “API Token.” This token is what connects your Home Assistant to your SleepMe devices.
 	•	Help Along the Way:
 	•	If you accidentally enter the wrong token, you’ll see a message that says, “Invalid API token, please try again.”
